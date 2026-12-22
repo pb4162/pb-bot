@@ -66,3 +66,15 @@ steps:
       dockerfile: Dockerfile
       tags:
         - ${CI_COMMIT_TAG##release/}
+
+  - name: manual
+    when:
+      - event: manual
+    image: woodpeckerci/plugin-docker-buildx:6.1.2
+    settings:
+      repo: *repos
+      platforms: *platforms
+      logins: *logins
+      dockerfile: Dockerfile
+      tags:
+        - manual-${CI_COMMIT_SHA}
