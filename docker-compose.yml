@@ -1,0 +1,8 @@
+services:
+  pb-bot:
+    build: .
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - ./docker/config:/config
+      - ./docker/data:/data
+    env_file: .env

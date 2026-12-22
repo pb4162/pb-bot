@@ -1,0 +1,12 @@
+*/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+!src
+!db
+!pyproject.toml
+!uv.lock
+!README.md
