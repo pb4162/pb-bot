@@ -20,11 +20,9 @@ when:
     branch: main
     path:
       include: *include_paths
-      exclude: *exclude_paths
   - event: [pull_request]
     path:
       include: *include_paths
-      exclude: *exclude_paths
   - event: tag
     ref: *tag_ref
   - event: manual
